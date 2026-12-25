@@ -15,6 +15,7 @@ Collection of my LeetCode solutions.
 | [0031-next-permutation](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0035-search-insert-position) |
+| [0042-trapping-rain-water](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0074-search-a-2d-matrix) |
@@ -51,6 +52,7 @@ Collection of my LeetCode solutions.
 | [0019-remove-nth-node-from-end-of-list](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0141-linked-list-cycle) |
@@ -149,6 +151,7 @@ Collection of my LeetCode solutions.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -190,6 +193,7 @@ Collection of my LeetCode solutions.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0071-simplify-path) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0155-min-stack) |
@@ -341,6 +345,7 @@ Collection of my LeetCode solutions.
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0042-trapping-rain-water) |
 | [0739-daily-temperatures](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/0901-online-stock-span) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/HimanshiSingla-Sigma/DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
